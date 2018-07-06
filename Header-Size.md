@@ -1,6 +1,12 @@
 Every message sent between server and clients, have header start with `msgType (short)` then following with messages data
 
-** I've packed objectId (uint) so it can have packet size from 2-4 bytes **
+Size of data
+* byte = 8 bits
+* short = 2 bytes
+* int = 4 bytes
+* long = 8 bytes
+
+** I've packed uint so it can have packet size from 2-4 bytes, ulong too it can have packet size from 2-8 bytes **
 
 ### Client net function calls ###
 Client net function calls header size will equal to:
